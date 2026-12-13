@@ -966,7 +966,7 @@ const sensHTML=()=>{const c=CFG();
  +'</p><p>Tip: in 3D games, drag the right side of the screen to turn the camera (up/down tilts it).</p>'};
 let ownErr='',ownQ='',alv=0;let tab='Home',cat='',owner=false,sec='Dashboard',out='',stop=null,run=null;
 const SHOP=[['😎',100],['🤖',200],['🐯',300],['🥷',400],['💀',500],['👑',800],['🐉',1200],['🔥',1500]];
-const GOOGLE_CLIENT_ID=''; /* paste your ...apps.googleusercontent.com Client ID here */
+const GOOGLE_CLIENT_ID='461729655852-oib2ilnuj8d19pq11pbubpipiq0dtr9l.apps.googleusercontent.com'; /* paste your ...apps.googleusercontent.com Client ID here */
 function googleSignIn(){const o=document.createElement('div');o.style.cssText='position:fixed;inset:0;z-index:999;background:#000c;display:flex;align-items:center;justify-content:center;padding:16px';
  o.innerHTML='<div style="background:#343b66;color:#fff;border:2px solid #ff8a1f;border-radius:16px;padding:20px;max-width:340px;text-align:center;display:flex;flex-direction:column;gap:12px;align-items:center"><b>Sign in with Google</b><div></div><small></small><button class="btn">Close</button></div>';
  document.body.appendChild(o);const [,slot,msg,close]=o.firstChild.children;close.onclick=()=>o.remove();const who=me();if(who.email)msg.textContent='Linked: '+who.email;
